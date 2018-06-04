@@ -1,0 +1,45 @@
+Term | SunnyLang Equivalent | Status
+--- | --- | ---
+int | Dennis | Implemented
+float | Mac | Implemented
+string | Charlie | Partially Implemented
+boolean | Dee | Implemented
+void | Frank | Implemented
+declare | JoinTheGang | Implemented
+assign | Milksteak | Implemented
++= | LittleGreenGhouls | Implemented
+-= | YourFinestJellyBeans | Implemented
+/= | BoiledJeans | Implemented
+*= | RatStick | Implemented
+%= | GreenMan | Implemented
+^= | KittenMittons | Implemented
+++ | AnEggInThisTryingTime | Implemented
+-- | FightMilk | Implemented
+FunctionBegin | TheBirdsOfWar | Implemented
+FunctionEnd | TheTrashman | Implemented
+Return | TheTalibum | Implemented
+Print | BangTheWaitress | Not Implemented
+\+ | BrownOut | Implemented
+\- | CoverYourKneesIfYou'reGonnaBeWalkingAroundHere | Implemented
+\* | Let'sHuffSomeGlue | Implemented
+\/ | GoToeToToeOnBirdLawAndSeeWhatHappens | Implemented
+\^ | StrapOnMyJobHelmetAndSqueezeDownIntoAJobCannonAndFireOffIntoJobLand | Implemented
+\% | PayTheTrollToll | Implemented
+\( | BlastMe | Implemented
+\) | InTheAss | Implemented
+\> | WadOfHundreds | Implemented
+\< | MagnumCondoms | Implemented
+\== | ReadyToPlow | Implemented
+\>= | WadOfHundredsReadyToPlow | Implemented
+\<= | MagnumCondomsReadyToPlow | Implemented
+and | LiamMcPoyle | Implemented
+or | RyanMcPoyle | Implemented
+If | Dayman | Implemented
+Elif | FighterOfTheNightman | Implemented
+Else | ChampionOfTheSun | Implemented
+EndIf | MasterOfKarateAndFriendshipForEveryone | Implemented
+ForBegin | Rickety | Implemented
+ForEnd | Cricket | Implemented
+WhileBegin | Pepe | Implemented
+WhileEnd | Sylvia | Implemented
+Comment | WildcardBitches | Implemented
