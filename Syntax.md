@@ -1,6 +1,4 @@
-# Syntax
-
-## Variables
+# Variables
 
 Variables must be declared with an accepted type in the following format:
 
@@ -31,7 +29,7 @@ Notes:
  - boolean variables are much the same as in C, where True = 1 and False = 0. 
    - As such, boolean variables can be used in any mathematical expression
 
-## Expression Evaluation
+# Expression Evaluation
 
 The evaluator expects an infix expression and evaluates as such. 
 
@@ -46,7 +44,7 @@ SunnyLang doesn't give a fuck about whitespace. The only use for whitespace is t
 
 Why not have a universal open/close statement? Because then my if-else commands wouldn't be as fun. And SunnyLang is all about fun.
 
-## If-Else Logic
+# If-Else Logic
 
 If-Else statements operate much the same as in any other language, if an expression is evaluated as True, then the code under it is executed. 
 Otherwise, we jump to the next statement that evaluates as true. There are two important syntactical pieces to note.
@@ -73,7 +71,7 @@ ChampionOfTheSun
 MasterOfKarateAndFriendshipForEveryone
 ```
 
-## For Loops
+# For Loops
 
 For Loops, again, are similar to most languages, with the exception that loops will be operated using a ForBegin and ForEnd. In addition, the for loop will receive as input the name of the variable to be used, the start value, the inequality to use, the end value and the interval over which to iterate. The interval value can be either positive or negative, and does not need to be an integer.
 
@@ -97,7 +95,7 @@ Rickety {variable} {variable_type} {begin value} {inequality} {end value} {inter
 Cricket
 ```
 
-## While Loops
+# While Loops
 
 While loop syntax is similar to for loop syntax, except that:
 1. Any variable used in the evaluation expression must exist prior to the WhileBegin call.
