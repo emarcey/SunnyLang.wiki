@@ -96,7 +96,9 @@ The below code is an implementation of the FizzBuzz problem in SunnyLang:
 TheBirdsOfWar Frank FizzBuzz
 JoinTheGang i Dennis Milksteak 1
 Rickety i 0 MagnumCondoms 100 1
-Dayman BlastMe i PayTheTrollToll 3 InTheAss ReadyToPlow 0
+Dayman BlastMe BlastMe i PayTheTrollToll 3 InTheAss ReadyToPlow 0 InTheAss LiamMcPoyle BlastMe BlastMe i PayTheTrollToll 5 InTheAss ReadyToPlow 0 InTheAss
+"FizzBuzz"
+FighterOfTheNightman BlastMe i PayTheTrollToll 3 InTheAss ReadyToPlow 0
 "Fizz"
 FighterOfTheNightman BlastMe i PayTheTrollToll 5 InTheAss ReadyToPlow 0
 "Buzz"
