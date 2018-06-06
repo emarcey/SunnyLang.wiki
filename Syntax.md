@@ -2,8 +2,11 @@
 1. [Variables](https://github.com/evanmarcey/SunnyLang/wiki/Syntax/#variables)
 2. [Expression Evaluation](https://github.com/evanmarcey/SunnyLang/wiki/Syntax#expression-evaluation)
 3. [Control-Flow Expressions](https://github.com/evanmarcey/SunnyLang/wiki/Syntax#control-flow-expressions)
+    
     3.1 [If-Else Logic](https://github.com/evanmarcey/SunnyLang/wiki/Syntax#if-else-logic)
+    
     3.2 [For Loops](https://github.com/evanmarcey/SunnyLang/wiki/Syntax#for-loops)
+    
     3.3 [While Loops](https://github.com/evanmarcey/SunnyLang/wiki/Syntax#while-loops)
 4. [Functions](https://github.com/evanmarcey/SunnyLang/wiki/Syntax#functions)
 5. [Printing](https://github.com/evanmarcey/SunnyLang/wiki/Syntax#printing)
