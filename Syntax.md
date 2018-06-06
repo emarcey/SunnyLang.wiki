@@ -25,7 +25,6 @@ Dee | boolean
 Charlie | string
 
 Notes:
- - strings may be declared, but the evaluation of strings is not yet implemented, so using them in an expression will throw an error
  - boolean variables are much the same as in C, where True = 1 and False = 0. 
    - As such, boolean variables can be used in any mathematical expression
 
@@ -34,6 +33,40 @@ Notes:
 The evaluator expects an infix expression and evaluates as such. 
 
 Order of operations is much the same as in a math class, except that some additional handling is invoked so that equality signs can be used. Equality signs evaluate the entire left-hand side of an expression (up to a '('), store the result of the left-hand side, then continue evaluating the entirety of the right-hand side (up to a ')') before comparing the results.
+
+Numeric variables (int, boolean, numeric) can be operated on using any of the existing operations. 
+
+String variables can be added together or compared.
+
+In addition, a string variable can be multiplied by a numeric variable to duplicate it (i.e. "test" * 2 -> "testtest")
+
+Below, I've included a list of all operators acceptable in SunnyLang: 
+
+Term | SunnyLang Equivalent | Status
+--- | --- | ---
+\+ | BrownOut
+\- | CoverYourKneesIfYou'reGonnaBeWalkingAroundHere
+\* | Let'sHuffSomeGlue
+\/ | GoToeToToeOnBirdLawAndSeeWhatHappens
+\^ | StrapOnMyJobHelmetAndSqueezeDownIntoAJobCannonAndFireOffIntoJobLand
+\% | PayTheTrollToll
+\( | BlastMe
+\) | InTheAss
+\> | WadOfHundreds
+\< | MagnumCondoms
+\== | ReadyToPlow
+\>= | WadOfHundredsReadyToPlow
+\<= | MagnumCondomsReadyToPlow
+and | LiamMcPoyle
+or | RyanMcPoyle
++= | LittleGreenGhouls
+-= | YourFinestJellyBeans
+/= | BoiledJeans
+*= | RatStick
+%= | GreenMan
+^= | KittenMittons
+++ | AnEggInThisTryingTime
+-- | FightMilk
 
 ### Known-Issues:
 
