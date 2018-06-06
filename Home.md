@@ -17,5 +17,5 @@ Meow!
 ### Important Links
 
 1. [Syntax Overview](https://github.com/evanmarcey/SunnyLang/wiki/Syntax): How to write a program in SunnyLang
-2. [Complete List of Commands](https://github.com/evanmarcey/SunnyLang/wiki/Complete-List-of-Keywords).
-3. [Examples](https://github.com/evanmarcey/SunnyLang/wiki/Examples).
+2. [Complete List of Commands](https://github.com/evanmarcey/SunnyLang/wiki/Complete-List-of-Keywords): everything you can do with SunnyLang.
+3. [Examples](https://github.com/evanmarcey/SunnyLang/wiki/Examples): some simple scripts to see how SunnyLang works.
