@@ -14,9 +14,8 @@ Come on down to Paddy's Pub! We're the home of the original SunnyLang!
 
 Meow!
 
+### Important Links
 
-Check [here](https://github.com/evanmarcey/SunnyLang/wiki/Syntax) for a quick overview of how to write a program in SunnyLang.
-
-To check out the complete list of keywords and commands used by SunnyLang, head [here](https://github.com/evanmarcey/SunnyLang/wiki/Complete-List-of-Keywords).
-
-And, to see some examples, check out [this page](https://github.com/evanmarcey/SunnyLang/wiki/Examples).
+1. [Syntax Overview](https://github.com/evanmarcey/SunnyLang/wiki/Syntax): How to write a program in SunnyLang
+2. [Complete List of Commands](https://github.com/evanmarcey/SunnyLang/wiki/Complete-List-of-Keywords).
+3. [Examples](https://github.com/evanmarcey/SunnyLang/wiki/Examples).
