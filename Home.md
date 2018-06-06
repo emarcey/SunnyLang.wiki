@@ -21,6 +21,8 @@ SunnyLang is parsed and evaluated line-by-line, so any declarations must occur p
 
 ## Important Links
 
-1. [Syntax Overview](https://github.com/evanmarcey/SunnyLang/wiki/Syntax): How to write a program in SunnyLang
-2. [Complete List of Commands](https://github.com/evanmarcey/SunnyLang/wiki/Complete-List-of-Keywords): everything you can do with SunnyLang.
-3. [Examples](https://github.com/evanmarcey/SunnyLang/wiki/Examples): some simple scripts to see how SunnyLang works.
+1. [Getting Started](https://github.com/evanmarcey/SunnyLang/wiki/Getting-Started): How to get set up running or editing the SunnyLang interpreter.
+2. [Syntax Overview](https://github.com/evanmarcey/SunnyLang/wiki/Syntax): How to write a program in SunnyLang
+3. [Complete List of Commands](https://github.com/evanmarcey/SunnyLang/wiki/Complete-List-of-Keywords): everything you can do with SunnyLang.
+4. [Examples](https://github.com/evanmarcey/SunnyLang/wiki/Examples): some simple scripts to see how SunnyLang works.
+
