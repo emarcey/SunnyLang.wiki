@@ -42,7 +42,7 @@ In addition, a string variable can be multiplied by a numeric variable to duplic
 
 Below, I've included a list of all operators acceptable in SunnyLang: 
 
-Term | SunnyLang Equivalent | Status
+Term | SunnyLang Equivalent
 --- | --- | ---
 \+ | BrownOut
 \- | CoverYourKneesIfYou'reGonnaBeWalkingAroundHere
