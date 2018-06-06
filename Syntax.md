@@ -1,3 +1,13 @@
+# Table of Contents
+1. [Variables](https://github.com/evanmarcey/SunnyLang/wiki/Syntax/#variables)
+2. [Expression Evaluation](https://github.com/evanmarcey/SunnyLang/wiki/Syntax#expression-evaluation)
+3. [Control-Flow Expressions](https://github.com/evanmarcey/SunnyLang/wiki/Syntax#control-flow-expressions)
+    3.1 [If-Else Logic](https://github.com/evanmarcey/SunnyLang/wiki/Syntax#if-else-logic)
+    3.2 [For Loops](https://github.com/evanmarcey/SunnyLang/wiki/Syntax#for-loops)
+    3.3 [While Loops](https://github.com/evanmarcey/SunnyLang/wiki/Syntax#while-loops)
+4. [Functions](https://github.com/evanmarcey/SunnyLang/wiki/Syntax#functions)
+5. [Printing](https://github.com/evanmarcey/SunnyLang/wiki/Syntax#printing)
+
 # Variables
 
 Variables must be declared with an accepted type in the following format:
@@ -183,3 +193,25 @@ TheBirdsOfWar {return datatype} {nameOfFunction} {variable1} {datatype1} {variab
 TheTalibum {return datatype}
 TheTrashman 
 ```
+
+# Printing
+
+Printing out a response in SunnyLang is relatively simple. It can be done either with a line of code that is purely an expression (including variables), or by a line that has the print function, followed by an expression.
+
+SunnyLangName | Translation
+--- | ---
+Print | BangTheWaitress
+
+Here's a quick example of two ways to print something.
+```
+1 BrownOut 2
+--- or ---
+BangTheWaitress 1 BrownOut 2
+```
+
+Either of these return 3 (the result of 1+2).
+
+### Note:
+
+I plan to add more to the print function, like the use of variables, in the future.
+
