@@ -15,7 +15,9 @@ Come on down to Paddy's Pub! We're the home of the original SunnyLang!
 Meow!
 
 ## Overview
-SunnyLang is a statically-typed interpreted language where all of the commands are quotes from It's Always Sunny in Philadelphia. SunnyLang is parsed and evaluated line-by-line, so any declarations must occur prior to being called in the code.
+SunnyLang is a statically-typed interpreted language where all of the commands are quotes from It's Always Sunny in Philadelphia. 
+
+SunnyLang is parsed and evaluated line-by-line, so any declarations must occur prior to being called in the code.
 
 ## Important Links
 
