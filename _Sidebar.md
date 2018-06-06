@@ -1,0 +1,1 @@
+![](https://vignette.wikia.nocookie.net/itsalwayssunny/images/e/e0/Kitten-mittons2.jpg/revision/latest?cb=20100708223709)
