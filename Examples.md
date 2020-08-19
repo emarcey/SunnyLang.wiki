@@ -28,7 +28,7 @@ The response is:
 10.000000
 ```
 
-# 1. Basic Function
+# 2. Basic Function
 
 ```
 JoinTheGang temp1 Mac
